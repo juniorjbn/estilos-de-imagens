@@ -41,6 +41,20 @@ Estilos e formatos de imagem para usar de forma criativa nos seus posts. Cada es
 | Expressionismo | [estilos/expressionismo.md](estilos/expressionismo.md) | desespero, alerta sem fim, sobrecarga, ironia |
 | Blueprint | [estilos/blueprint.md](estilos/blueprint.md) | arquitetura, como funciona por dentro, migração, planejamento |
 | Papercraft | [estilos/papercraft.md](estilos/papercraft.md) | camadas de defesa, plataforma, abstração, jornada |
+| Psicodélico | [estilos/psicodelico.md](estilos/psicodelico.md) | caos, sobrecarga, alucinação de sistema, incidente fora de controle |
+| Japonês | [estilos/japones.md](estilos/japones.md) | calma, precisão, simplicidade, observabilidade, cultura de engenharia |
+| Indie groovy | [estilos/indie-groovy.md](estilos/indie-groovy.md) | comunidade, mentoria, bastidores, convites |
+| Editorial anos 90 | [estilos/editorial-anos-90.md](estilos/editorial-anos-90.md) | bastidor cru, cultura hacker, crítica, nostalgia |
+| Neo 3D | [estilos/neo-3d.md](estilos/neo-3d.md) | orquestração, arquitetura, IA, dados, lançamentos |
+| Cores vibrantes | [estilos/cores-vibrantes.md](estilos/cores-vibrantes.md) | alerta, polêmica, número forte, comparativo, opinião direta |
+| Retrô líquido | [estilos/retro-liquido.md](estilos/retro-liquido.md) | cultura, nostalgia, plantão, burnout, carreira |
+| Tipografia metálica | [estilos/tipografia-metalica.md](estilos/tipografia-metalica.md) | segurança, hardening, infraestrutura crítica, anúncio importante |
+| Mistura de fontes | [estilos/mistura-de-fontes.md](estilos/mistura-de-fontes.md) | perguntas, listas, comparações, stacks, papéis num time |
+| Rubberhose | [estilos/rubberhose.md](estilos/rubberhose.md) | plantão, perrengue, bastidores, humor nostálgico |
+| Romantasy | [estilos/romantasy.md](estilos/romantasy.md) | jornada, duelo, aliança, migração épica, séries em capítulos |
+| Memphis | [estilos/memphis.md](estilos/memphis.md) | eventos, comunidade, ironia, bagunça de dependências |
+| Cottagecore | [estilos/cottagecore.md](estilos/cottagecore.md) | ritmo, pausa, trabalho sustentável, comunidade pequena |
+| Bauhaus | [estilos/bauhaus.md](estilos/bauhaus.md) | fundamentos, arquitetura, princípios, menos é mais |
 
 ## Como usar
 
