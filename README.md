@@ -87,11 +87,12 @@ Todas as imagens de exemplo foram geradas com os mesmos valores, para comparar o
 
 As imagens ficam na pasta [exemplos](exemplos). Parte delas foi gerada antes de os prompts pedirem logotipo, então o logo do Kubernetes só aparece em algumas.
 
-Três exceções aos valores acima, só em `{ELEMENTOS}`:
+Quatro exceções aos valores acima, só em `{ELEMENTOS}`:
 
 - Pincel: "um pager tocando".
 - Variação pôster de mapa de calor: um olho com um relógio refletido na pupila.
 - Blueprint: um despertador mecânico que marca 3 horas, com um servidor, um pager e a roda do leme do Kubernetes entre as peças internas.
+- Japonês: um engenheiro de plantão de costas diante de uma mesa baixa, com notebook, chá e um pager tocando, um galho de pinheiro com lanternas ligadas como nós de um cluster (uma delas em vermelho), montanhas com névoa e um relógio marcando 3 horas (ponteiro ajustado à mão).
 
 ## Créditos
 
